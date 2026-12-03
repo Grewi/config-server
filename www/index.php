@@ -109,6 +109,7 @@ foreach ($files as $file) {
             font-size: large;
             text-decoration: none;
         }
+
         .github {
             margin-top: 10px;
             color: #fff;
@@ -116,10 +117,10 @@ foreach ($files as $file) {
             text-decoration: none;
             transition: 0.5s;
         }
+
         .github:hover {
             color: #00ed35;
         }
-        
     </style>
     <div class="wp">
         <div class="bl">

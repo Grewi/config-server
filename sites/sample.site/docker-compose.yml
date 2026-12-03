@@ -12,7 +12,9 @@ services:
       - ../../../www/site_dir:/var/www/html
       - ./logs:/var/log/apache2
     networks:
-      - webnet
+      webnet:
+        aliases:
+          - aliase-site 
     restart: unless-stopped
     mem_limit: 512m
     cpus: "0.50"
